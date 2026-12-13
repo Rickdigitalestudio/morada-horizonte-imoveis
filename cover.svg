@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Morada Horizonte Imóveis — villa futurista ao entardecer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f9fd8"/><stop offset=".55" stop-color="#a8c8ec"/><stop offset="1" stop-color="#f2a97e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a0"/><stop offset=".55" stop-color="#ffab63"/><stop offset="1" stop-color="#c65a2e"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f8ff"/><stop offset="1" stop-color="#8fa9cf"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#131a3a" stop-opacity=".72"/><stop offset=".55" stop-color="#131a3a" stop-opacity=".18"/><stop offset="1" stop-color="#131a3a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <g fill="#ffffff" opacity=".7" filter="url(#soft)">
+    <ellipse cx="300" cy="110" rx="260" ry="34"/><ellipse cx="880" cy="80" rx="300" ry="30"/><ellipse cx="1050" cy="170" rx="220" ry="36"/>
+  </g>
+  <path d="M0 470 L200 350 L400 455 L620 360 L840 470 L0 500 Z" fill="#5d74a6" opacity=".45"/>
+  <!-- villa orgânica -->
+  <path d="M430 430 C415 320 520 245 700 235 C890 225 1040 290 1062 385 C1072 428 1035 452 965 455 L535 458 C470 458 438 452 430 430 Z" fill="url(#shell)"/>
+  <path d="M478 428 C470 340 555 278 710 270 C870 262 1000 312 1018 388 C1024 416 995 430 940 431 L560 433 C515 433 482 438 478 428 Z" fill="url(#glass)"/>
+  <g stroke="#5a2c18" stroke-width="5" opacity=".5"><path d="M620 282 L616 432"/><path d="M770 272 L770 432"/><path d="M910 292 L920 430"/></g>
+  <path d="M680 432 C680 355 735 312 805 312 C875 312 922 360 922 432" fill="none" stroke="#ffe9c4" stroke-width="9" opacity=".9"/>
+  <rect x="540" y="320" width="40" height="112" rx="7" fill="#3a1e3f" opacity=".8"/>
+  <path d="M120 505 C120 465 175 448 280 446 L1010 444 C1100 444 1142 464 1142 498 C1142 538 1090 558 985 560 L290 562 C185 562 120 545 120 505 Z" fill="url(#shell)"/>
+  <path d="M180 538 C176 494 224 474 330 472 L900 470 C990 470 1040 488 1037 514 C1034 536 985 544 895 545 L340 546 C248 546 183 552 180 538 Z" fill="url(#glass)"/>
+  <g stroke="#5a2c18" stroke-width="5" opacity=".45"><path d="M400 473 L400 545"/><path d="M600 472 L600 546"/><path d="M790 471 L790 545"/></g>
+  <path d="M0 572 C320 540 880 540 1200 575 L1200 630 L0 630 Z" fill="#3c4a78"/>
+  <ellipse cx="640" cy="588" rx="460" ry="18" fill="#ffb877" opacity=".28" filter="url(#soft)"/>
+  <rect width="1200" height="630" fill="url(#shade)"/>
+  <!-- tipografia -->
+  <g font-family="Sora, Inter, Helvetica, Arial, sans-serif">
+    <rect x="64" y="64" width="52" height="52" rx="16" fill="#131a3a"/>
+    <path d="M76 98c5-12 10-17 14-17s9 5 14 17" fill="none" stroke="#f2b25c" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="90" cy="101" r="3.6" fill="#ffffff"/>
+    <text x="132" y="90" font-size="27" font-weight="800" fill="#ffffff">Morada Horizonte</text>
+    <text x="133" y="112" font-size="13" font-weight="600" letter-spacing="4" fill="#dceaff">IMÓVEIS</text>
+    <text x="64" y="238" font-size="72" font-weight="800" fill="#ffffff">Um novo jeito</text>
+    <text x="64" y="316" font-size="72" font-weight="800" fill="#f2b25c">de morar</text>
+    <text x="64" y="366" font-size="24" font-weight="500" fill="#eef5ff">Busca inteligente · Simulador · Visita pelo WhatsApp</text>
+    <rect x="64" y="398" width="252" height="46" rx="23" fill="#ffffff" opacity=".94"/>
+    <text x="190" y="428" font-size="18" font-weight="700" fill="#131a3a" text-anchor="middle">Conceito imobiliário premium</text>
+  </g>
+</svg>

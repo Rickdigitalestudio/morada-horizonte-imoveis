@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rickdigitalestudio.github.io/morada-horizonte-imoveis/sitemap.xml
